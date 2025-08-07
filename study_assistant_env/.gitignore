@@ -3,3 +3,5 @@ bin/
 include/
 lib/
 lib64/
+src/credentials.json
+src/token.json
